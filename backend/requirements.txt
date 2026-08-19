@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langgraph
+anthropic
+qdrant-client
+sentence-transformers
+stable-baselines3
+gymnasium
+pydantic
+sqlalchemy
+websockets
+python-dotenv
+groq
